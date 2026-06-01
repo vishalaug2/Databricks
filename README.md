@@ -1,2 +1,2 @@
 # Databricks
-Learning Databricks
+Learning Databricks platform
